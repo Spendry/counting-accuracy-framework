@@ -26,4 +26,4 @@ On the paper's representative task it reproduces the error-probability optimum (
 
 ## Credit and license
 
-Sammuel Pendry, developed with Claude (Anthropic). CC BY 4.0.
+S. Pendry, developed with Claude (Anthropic). CC BY 4.0.

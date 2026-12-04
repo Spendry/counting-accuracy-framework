@@ -2,7 +2,7 @@
 
 *A boundary-protected probabilistic framework for manual count accuracy*
 
-Sammuel Pendry · CC BY 4.0 · developed with Claude (Anthropic)
+S. Pendry · CC BY 4.0 · developed with Claude (Anthropic)
 
 > Part I derives the error model, Part II adds rework cost under a tolerance band, and Part III adds counting time. The three parts optimize different targets and recommend three different group sizes for the same task.
 
